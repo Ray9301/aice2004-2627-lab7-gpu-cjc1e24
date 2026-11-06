@@ -1,6 +1,6 @@
 # Versions:
 - 2026/11/06, 10:21 :
-  - Type:
+  - Typo in L1.1:
     - `/etc/wls.conf` -> `/etc/wsl.conf`
 - 2026/11/06, 9:50 :
   - The scripts were checked into git without the "x" execute bit 
@@ -321,7 +321,7 @@ the hostname of the VM, to get a specific prompt. We saw above that the
 default HOSTNAME of the VM is going to be the same as the lab machine.
 You can change it to something more descriptive, for example `AICE2004-Lab4-VM`:
 
-*NOTE*: Originally there was a type of `/etc/wls.conf` rather than `/etc/wsl.conf`.
+**NOTE**: _Originally there was a typo of `/etc/wls.conf` rather than `/etc/wsl.conf`._
 
 1. Log into the VM (i.e. `wsl -d AICE2004-Lab4`)
 
