@@ -1,5 +1,19 @@
 # Versions:
 
+- 2026/11/06, 8:20 :
+  - Correction to typo:
+    - Section L1.3 : originally the text said:
+      "- Omitting the first 1000 bytes in the stream:"
+      but the associated command actually omitted the first 150,000 bytes, which was the intended effect.
+      Text has be en corrected to match the command:
+      "- Omitting the first 150,000 bytes in the stream:"
+  - Note on marks weighting for lab questions.
+  - Note on use of AI within lab. A summary is : 
+    - Use of _local_ generative AI models is allowed, but specifically only models from Lab 2, so:
+      - gemma-4-E2B-it-UD-Q4_K_XL
+      - Qwen3.8-27B-Q4_0
+    - Use of _online_ or _remote_ generative AI tools (Claude, ChatGPT, Github Copilot, etc)
+      is not permitted for this lab.
 - 2026/11/02 : Initial release
 
 # Lab goals
@@ -12,6 +26,43 @@ The goals of the lab are to:
 Note that the actual image processing being done here is a bit
 trivial, and mainly chosen to provide a simple platform with
 which to play around with scaling.
+
+# Assessment
+
+The lab is out of 25 marks, with the following weighting:
+- Preparation quiz : 40% (10/25)
+- Completion quiz : 60% (15/25)
+  - In the completion quiz the questions are worth different amounts of marks.
+
+# Use of generative AI tools
+
+A natural question that came up is "can we use AI for this, given this follows from lab 2",
+which I meant to put in originally and forgot. The answer is yes, but with some restrictions.
+
+Use of _local_ generative AI models is allowed, but specifically only models from Lab 2, so:
+- gemma-4-E2B-it-UD-Q4_K_XL
+- Qwen3.8-27B-Q4_0
+It doesn't matter whether you use `pi`, or the local web interface, or some other agent,
+but the models need to be local and specifically one of those two tools.
+
+Use of _online_ or _remote_ generative AI tools (Claude, ChatGPT, Github Copilot, etc)
+is not permitted for this lab.
+
+Essentially: if you want to use AI that is ok (and you'll be using it more over following
+labs in a more structured way), but we don't want you to use frontier models that can
+just one-shot solutions for you so you don't do anything or learn anything.
+
+Also, if your scripting knowledge from AICE1006 is decent, then for this lab you are just
+as likely to find it faster to do things manually.
+
+Places you _may_ find local AI useful are:
+
+- Automating the creation of scripts to perform experiments in L1.6. The small gemma4 model
+  is reasonably good at this. Qwen tends to overthink things by default, and will be slower than you are.
+
+- Designing and implementing the alternative method in L1.7.
+
+But remember that you are responsible for whatever you submit, regardless of if an AI helped.
 
 # Preparation
 
@@ -371,7 +422,7 @@ and seeing how it affects the output. For example, try running:
   $ ./bunny_src_720x432.sh | ./gray_play.sh 720 431
   ```
 
-- Omitting the first 1000 bytes in the stream:
+- Omitting the first 150,000 bytes in the stream:
   ```
   $ ./bunny_src_720x432.sh | tail -c +150000  | ./gray_play.sh 720 432
   ```
