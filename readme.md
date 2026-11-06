@@ -1,4 +1,7 @@
 # Versions:
+- 2026/11/06, 11:50 :
+  - Errors in random generation scripts for L1.6, causing size zero file.
+  - Poor choice of parameters, meaning L1.6-a will be marked as correct.
 - 2026/11/06, 10:21 :
   - Typo in L1.1:
     - `/etc/wls.conf` -> `/etc/wsl.conf`
@@ -597,15 +600,16 @@ them. We can do this with a few utilities:
 - The program `head` reads the start of a file up to a certain limit of bytes or lines, then discards the rest.
    - More specifically `head -c N` reads the first `N` bytes from `stdin` and copies them to `stdout`.
 
+*NOTE*: Originally this would create empty files. Check your files actually have the correct size
+using `ls -la output`.
+
 Given a number of bytes `N`, we can create random data of any size using:
 ```
-$ N=64
-$ < /dev/urandom | head -c ${N} > output/random_${N}.bin
+$ < /dev/urandom head -c 128 > output/random_128.bin
 ```
 or equivalently:
 ```
-$ N=64
-$ head -c ${N} /dev/urandom > output/random_${N}.bin
+$ head -c 128 /dev/urandom > output/random_128.bin
 ```
 
 We can then run a filter on the file using:
@@ -615,7 +619,11 @@ $ <output/random_64.bin bin/filter 8 8 1 > /dev/null
 
 ### L1.6.1 : Scaling with square image size
 
-Create binary files of the form `output/random_${N}.bin` for `N` of size 64, 256, 1024, 4096, ...,  1048576, 4194304  (so nine values in total).
+*Note$: these parameters were poorly chosen, so you won't see enough differences without using
+`time` techniques that would be unreasonable for you to be able to apply. As a result L1.6-a
+will be marked as correct.
+
+Create binary files of the form `output/random_N.bin` for `N` of size 64, 256, 1024, 4096, ...,  1048576, 4194304  (so nine values in total).
 
 Run both the original filter and the parallel filter
 for each `N` with `width`=`height`=`sqrt(N)` and 'repeats'=64.
