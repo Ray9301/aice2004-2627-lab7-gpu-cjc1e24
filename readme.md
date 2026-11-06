@@ -1,5 +1,7 @@
 # Versions:
-
+- 2026/11/06, 9:50 :
+  - The scripts were checked into git without the "x" execute bit 
+  - Running `chmod u+x *.sh` should fix it
 - 2026/11/06, 8:20 :
   - Correction to typo:
     - Section L1.3 : originally the text said:
@@ -373,6 +375,16 @@ For performance and portability reasons I would personally always use `~`, but i
 think through the implications.
 
 ## L1.3 : Video tools
+
+*NOTE*: (2026/11/06, 9:50) The scripts were accidentally checked in without the execute bit set.
+If you see:
+```
+-bash: ./bunny_src_720x432.sh: Permission denied
+```
+then make them executable with:
+```
+chmod u+x *.sh
+```
 
 The script `./bunny_src_720x423.sh` streams the video file `data/big_buck_bunny_scene_720x432.mp4`
 to `stdout` as a stream of 720x423 8-bit pixel frames.
