@@ -614,7 +614,7 @@ $ head -c 128 /dev/urandom > output/random_128.bin
 
 We can then run a filter on the file using:
 ```
-$ <output/random_64.bin bin/filter 8 8 1 > /dev/null
+$ <output/random_128.bin bin/filter 8 8 1 > /dev/null
 ```
 
 ### L1.6.1 : Scaling with square image size
