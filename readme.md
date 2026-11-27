@@ -86,12 +86,12 @@ _It's also a fun way of watching CUDA processes come and go, and monitoring GPU 
 
 ### L2.1 : Create a new repository for the lab7 code in git.soton.ac.uk
 
-Create a clone of the [lab4 repository](https://git.soton.ac.uk/aice2004/aice2004-2627-lab4-multi-core) in
+Create a clone of this repository in
 git.soton.ac.uk called "aice2004-2627-lab7-gpu-$USER", where $USER is your
 university user name. It's up to you how you do this, you could:
 
 - Fork, clone:
-    1. Use the git.soton.ac.uk web interface to fork the lab4 repository to a new repository called "aice2004-2627-lab7-gpu-$USER"
+    1. Use the git.soton.ac.uk web interface to fork this repository to a new repository called "aice2004-2627-lab7-gpu-$USER"
         - Make sure to set the visibility to "Private"
     2. Clone the fork to your local machine
 - Clone, rename, push (as in the previous lab):
