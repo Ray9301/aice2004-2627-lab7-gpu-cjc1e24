@@ -261,15 +261,19 @@ Or if you prefer a table form of claimed vs actual levels for marking,
 with the claimed level of functionality on the left, and the actual level
 of functionality on the top:
 
-                | NoAttempt | Irrelevant | Broken | Partial | Complete 
-----------------+-----------+------------+--------+---------+---------
-NoAttempt       | 20%       | 20%        | 20%    | 20%     | 20%
-Broken          | 00%       | 00%        | 40%    | 40%     | 40%
-Partial         | 00%       | 00%        | 20%    | 60%     | 60%
-Complete        | 00%       | 00%        | 20%    | 40%     | 100%
+|                | NoAttempt | Irrelevant | Broken | Partial | Complete 
+|----------------|-----------|------------|--------|---------|---------
+|NoAttempt       | 20%       | 20%        | 20%    | 20%     | 20%
+|Broken          | 00%       | 00%        | 40%    | 40%     | 40%
+|Partial         | 00%       | 00%        | 20%    | 60%     | 60%
+|Complete        | 00%       | 00%        | 20%    | 40%     | 100%
 
 Q2.A : (Weight 1) What is the level of src/filter_kernel2d_sw.cpp?
+
 Q2.B : (Weight 2) What is the level of src/filter_kernel2d_tbb.cpp?
+
 Q2.C : (Weight 4) What is the level of src/filter_kernel2d_cuda_v1.cu?
+
 Q2.D : (Weight 5) What is the level of src/filter_kernel2d_cuda_v2.cu?
+
 Q2.E : (Weight 1) What is the commit hash that you want this assessed at?
