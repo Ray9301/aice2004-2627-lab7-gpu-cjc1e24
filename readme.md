@@ -21,7 +21,7 @@ are quite tedious, and could be prepared in parallel with the work that you are 
 Be aware that running local llama.cpp _will also use the GPU_. This includes
 both GPU RAM resources and GPU compute while answering questions. For
 that reason I'm not steering you towards using local models here,
-but you can absolutely doin
+but you can absolutely do it if you find it useful.
 
 ## L1 : Install Lab7-CUDA-VM
 
