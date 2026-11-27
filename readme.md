@@ -250,11 +250,11 @@ Your assessed levels can be:
 - Broken : 40% for trying, but not succeeding.
     - 0% if the implementation is actually Irrelevant or NoAttempt.
 - Partial : 60% for a genuine attempt which works under some circumstances.
-    - 20% if it is Broken
+    - 10% if it is Broken
     - 0% if it is Irrelevant or NoAttempt.
 - Complete : 100% for something that works under all circumstances.
     - 40% if it is Partial
-    - 20% if it is Broken
+    - 10% if it is Broken
     - 0% if it is Irrelevant or NoAttempt.
 
 Or if you prefer a table form of claimed vs actual levels for marking,
@@ -265,8 +265,8 @@ of functionality on the top:
 |----------------|-----------|------------|--------|---------|---------
 |NoAttempt       | 20%       | 20%        | 20%    | 20%     | 20%
 |Broken          | 00%       | 00%        | 40%    | 40%     | 40%
-|Partial         | 00%       | 00%        | 20%    | 60%     | 60%
-|Complete        | 00%       | 00%        | 20%    | 40%     | 100%
+|Partial         | 00%       | 00%        | 10%    | 60%     | 60%
+|Complete        | 00%       | 00%        | 10%    | 40%     | 100%
 
 Q2.A : (Weight 1) What is the level of src/filter_kernel2d_sw.cpp?
 
