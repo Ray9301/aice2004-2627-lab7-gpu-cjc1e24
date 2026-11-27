@@ -1,4 +1,9 @@
 
+## History
+
+- 2026/11/27, 10:06
+  - Q2.D was overweighted: should be 4, not 5 in order to match moodle
+
 ## Meta-information
 
 ### Completion quiz
@@ -274,6 +279,6 @@ Q2.B : (Weight 2) What is the level of src/filter_kernel2d_tbb.cpp?
 
 Q2.C : (Weight 4) What is the level of src/filter_kernel2d_cuda_v1.cu?
 
-Q2.D : (Weight 5) What is the level of src/filter_kernel2d_cuda_v2.cu?
+Q2.D : (Weight 4) What is the level of src/filter_kernel2d_cuda_v2.cu?
 
 Q2.E : (Weight 1) What is the commit hash that you want this assessed at?
